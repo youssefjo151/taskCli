@@ -1,0 +1,8 @@
+bin/
+test-bin/
+*.class
+.classpath
+.project
+.settings/
+/tmp/
+junit-platform-console-standalone-*.jar
